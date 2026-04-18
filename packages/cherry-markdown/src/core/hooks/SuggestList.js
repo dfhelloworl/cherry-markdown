@@ -34,6 +34,38 @@ export const suggesterKeywords = '/·、：“”【】（）《》`$¥￥'.conc
  */
 const SystemSuggestList = [
   {
+    icon: 'table',
+    label: 'table',
+    keyword: 'table',
+    value: '| Header | Header | Header |\n| --- | --- | --- |\n| Content | Content | Content |\n',
+  },
+  {
+    icon: 'code',
+    label: 'code',
+    keyword: 'code',
+    value: '```\n\n```\n',
+    goTop: 2,
+  },
+  {
+    icon: 'quote',
+    label: 'quote',
+    keyword: 'quote',
+    value: '> ',
+  },
+  {
+    icon: 'insertFlow',
+    label: 'mermaid',
+    keyword: 'mermaid',
+    value: '```mermaid\nflowchart LR\n    A[开始] --> B{判断}\n    B -->|是| C[处理]\n    B -->|否| D[结束]\n    C --> D\n```\n',
+    goTop: 7,
+  },
+  {
+    icon: 'checklist',
+    label: 'todo',
+    keyword: 'todo',
+    value: '- [ ] 待办事项\n',
+  },
+  {
     icon: 'h1',
     label: 'heading1',
     keyword: 'head1',
@@ -50,18 +82,6 @@ const SystemSuggestList = [
     label: 'heading3',
     keyword: 'head3',
     value: '### ',
-  },
-  {
-    icon: 'table',
-    label: 'table',
-    keyword: 'table',
-    value: '| Header | Header | Header |\n| --- | --- | --- |\n| Content | Content | Content |\n',
-  },
-  {
-    icon: 'code',
-    label: 'code',
-    keyword: 'code',
-    value: '```\n\n```\n',
   },
   {
     icon: 'link',
